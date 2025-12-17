@@ -1,0 +1,15 @@
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\NoemaEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\NoemaEngine.AssemblyInfoInputs.cache
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\NoemaEngine.AssemblyInfo.cs
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\NoemaEngine.csproj.CoreCompileInputs.cache
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\NoemaEngine.sourcelink.json
+C:\WAMPoffocial\www\GitHub\noema-engine\src\bin\Debug\net8.0\NoemaEngine.exe
+C:\WAMPoffocial\www\GitHub\noema-engine\src\bin\Debug\net8.0\NoemaEngine.deps.json
+C:\WAMPoffocial\www\GitHub\noema-engine\src\bin\Debug\net8.0\NoemaEngine.runtimeconfig.json
+C:\WAMPoffocial\www\GitHub\noema-engine\src\bin\Debug\net8.0\NoemaEngine.dll
+C:\WAMPoffocial\www\GitHub\noema-engine\src\bin\Debug\net8.0\NoemaEngine.pdb
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\NoemaEngine.dll
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\refint\NoemaEngine.dll
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\NoemaEngine.pdb
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\NoemaEngine.genruntimeconfig.cache
+C:\WAMPoffocial\www\GitHub\noema-engine\src\obj\Debug\net8.0\ref\NoemaEngine.dll
